@@ -1,0 +1,25 @@
+{
+ "envio": {
+  "id": "gen-vid-1796645236-72xRjN5xue4S12zQOPnD",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645236-72xRjN5xue4S12zQOPnD",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 10,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/9fa644550a06503fbe7b3477fba425e56f53636e/tramo_B_descenso.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_A_ultimo_v1.png",
+ "ultimo_fotograma": "docs/video/pruebas/vuelo_C_mastodonte_primero_v2b.png",
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. The shot starts high above the dry orange plain, looking down at a small waterhole ringed by a few trees. The drone descends steadily toward the waterhole in a wide, gentle curve: the plain, the dry grass and the trees grow larger, it skims just above the treetops and levels out two metres above the cracked mud of the shore. As it gets close, a small herd of large animals is seen at the water: each is a Gomphotherium, an extinct four-tusked relative of elephants: two upper tusks pointing forward and down, and two shorter straight lower tusks side by side at the tip of a long lower jaw; a short, thick trunk; small ears; column-like legs; wrinkled grey-brown skin with dried mud. The drone ends behind the nearest one, which drinks with its front feet at the water's edge, seen from behind. The clip ends exactly on the last frame. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - wind rushing softly during the descent, then water, distant birds and low rumbles. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796645236-72xRjN5xue4S12zQOPnD",
+  "generation_id": "gen-vid-1796645236-72xRjN5xue4S12zQOPnD",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645236-72xRjN5xue4S12zQOPnD",
+  "status": "completed",
+  "usage": {
+   "cost": 0.706006,
+   "is_byok": false
+  }
+ }
+}

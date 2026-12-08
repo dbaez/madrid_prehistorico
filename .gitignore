@@ -1,0 +1,25 @@
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Dependencias y restos
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+_to_delete/
+
+# Medios generados: van al almacenamiento de la aplicación, no a git
+Claude outputs/
+docs/capturas/
+docs/video/**/*.mp4
+docs/video/**/*.png
+docs/video/**/*.jpg
+
+# Paleoarte y referencias de terceros: tienen derechos de autor y el repositorio es público
+docs/referencias/**/*.png
+docs/referencias/**/*.jpg
+docs/referencias/**/*.jpeg
+docs/referencias/**/*.webp
+docs/referencias/**/*.mp4

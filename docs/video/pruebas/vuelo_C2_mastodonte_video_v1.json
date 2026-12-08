@@ -1,0 +1,29 @@
+{
+ "envio": {
+  "id": "gen-vid-1796647448-M3gJN4nuqcEcsljFSvca",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647448-M3gJN4nuqcEcsljFSvca",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 6,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/9fa644550a06503fbe7b3477fba425e56f53636e/C_mastodonte_referencia.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_C_mastodonte_primero_v2b.png",
+ "ultimo_fotograma": "docs/video/pruebas/vuelo_clave_K24_mastodonte_v4.png",
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. The camera flies forward, very low, toward the animal that is drinking at the edge of the waterhole, seen from behind; it passes between its hind legs, under its belly and out between its front legs beside its lowered head, then continues low over the water toward a second animal that drinks at the shore on the right, and ends close beside it, side-on. Both animals are a Gomphotherium, an extinct four-tusked relative of elephants: two upper tusks pointing forward and down, and two shorter straight lower tusks side by side at the tip of a long lower jaw; a short, thick trunk; small ears; column-like legs; wrinkled grey-brown skin with dried mud. They are not modern elephants. As the camera passes under the first one, the legs, the belly, the long lower jaw, the four tusks and the trunk are seen from below, very close. The clip ends exactly on the last frame. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - light wind, water, a low rumble, heavy breathing, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796647448-M3gJN4nuqcEcsljFSvca",
+  "generation_id": "gen-vid-1796647448-M3gJN4nuqcEcsljFSvca",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647448-M3gJN4nuqcEcsljFSvca",
+  "status": "completed",
+  "urls": [
+   "https://openrouter.ai/api/v1/videos/media/UTXOedfr9SZBzwNgizzaMyvxqbdFHF1WTcSGDhchYXA"
+  ],
+  "usage": {
+   "cost": 0.424774,
+   "is_byok": false
+  },
+  "expires_at": 1796734086
+ }
+}

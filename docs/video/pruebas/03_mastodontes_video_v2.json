@@ -1,0 +1,24 @@
+{
+ "envio": {
+  "id": "gen-vid-1796628150-Q5XaAkTNfcbGjJfuql0m",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796628150-Q5XaAkTNfcbGjJfuql0m",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/03_mastodontes_fotograma_v1.png",
+ "ultimo": "docs/video/pruebas/03_mastodontes_ultimo_v2.png",
+ "semilla": 14,
+ "prompt": "Natural-history documentary footage, real-time speed, camera locked on a tripod: no camera movement, no zoom, no cut. The clip goes smoothly from the first frame to the last frame; nothing else in the landscape changes. Two gomphotheres (Gomphotherium, four-tusked Miocene proboscideans) at a muddy waterhole. They stay where they are, in side profile, and never turn toward the camera. 0-2 s: the nearer animal slowly raises its head from the ground, trunk swinging gently; the farther animal keeps its trunk in the water, drinking. 2-5 s: the nearer animal holds its head up and shifts its weight without walking; the farther animal lifts its trunk out of the water and curls the tip toward its mouth, water dripping and ripples spreading. Slow, heavy movement; ears flap once; tails swish; reeds and dry grass move slightly in the breeze. Anatomy stays constant in every frame: each animal has two upper tusks and a long protruding lower jaw carrying two shorter lower tusks (four tusks), and a short thick trunk. Number, length and position of tusks never change. No new animals, no people. Audio: quiet ambience only - light wind, water dripping, a low rumble, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796628150-Q5XaAkTNfcbGjJfuql0m",
+  "generation_id": "gen-vid-1796628150-Q5XaAkTNfcbGjJfuql0m",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796628150-Q5XaAkTNfcbGjJfuql0m",
+  "status": "completed",
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  }
+ }
+}

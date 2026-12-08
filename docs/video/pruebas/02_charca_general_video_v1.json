@@ -1,0 +1,28 @@
+{
+ "envio": {
+  "id": "gen-vid-1796629373-2EwESUKYNgZnv9Nmj7B1",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629373-2EwESUKYNgZnv9Nmj7B1",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/02_charca_general_fotograma_v1.png",
+ "ultimo": "docs/video/pruebas/02_charca_general_ultimo_v1.png",
+ "semilla": 14,
+ "prompt": "Natural-history documentary footage, real-time speed, camera locked on a tripod: no camera movement, no zoom, no cut. The clip goes smoothly from the first frame to the last frame; nothing else in the landscape changes. Wide shot of a waterhole in a dry Miocene savanna. Small hornless rhinoceroses wade slowly in the shallows, ripples spreading; gomphotheres at the far-left shore sway their trunks; birds glide across the sky; heat haze shimmers above the plain; reeds move in the breeze. All animals stay small, slow and in their places. No new animals, no people. Audio: quiet natural ambience only - light wind, water, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796629373-2EwESUKYNgZnv9Nmj7B1",
+  "generation_id": "gen-vid-1796629373-2EwESUKYNgZnv9Nmj7B1",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629373-2EwESUKYNgZnv9Nmj7B1",
+  "status": "completed",
+  "urls": [
+   "https://openrouter.ai/api/v1/videos/media/6vbLM6yYFpSxqTE97zZHYXTE75NTSsatyak51EJq0BA"
+  ],
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  },
+  "expires_at": 1796717814
+ }
+}

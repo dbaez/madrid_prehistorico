@@ -1,0 +1,25 @@
+{
+ "envio": {
+  "id": "gen-vid-1796645279-mbTpJVmLYCGap5ld0ZLX",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645279-mbTpJVmLYCGap5ld0ZLX",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 7,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/9fa644550a06503fbe7b3477fba425e56f53636e/tramo_D_rinocerontes.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_C_ultimo_v2.png",
+ "ultimo_fotograma": null,
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. The drone flies low and steadily forward over the still water of the waterhole, leaving the large animal behind, toward the far shore. There, among reeds, two animals stand in the shallows, each a Prosantorhinus, a small Miocene rhinoceros built like a small hippo: barrel-shaped body, very short stocky legs, large head held low, small ears, smooth grey skin with a few folds, and NO horn. The camera passes close to them at water level - one drinks, the other wades belly-deep - and turns gently along the shore. Beyond the water, on open cracked ground beside a dense green thicket of bushes, three small horses come into view in the distance. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - water lapping, a snort, light wind, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796645279-mbTpJVmLYCGap5ld0ZLX",
+  "generation_id": "gen-vid-1796645279-mbTpJVmLYCGap5ld0ZLX",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645279-mbTpJVmLYCGap5ld0ZLX",
+  "status": "completed",
+  "usage": {
+   "cost": 0.495082,
+   "is_byok": false
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "envio": {
+  "id": "gen-vid-1796629392-NjOjmkcSTsis8sTdn49w",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629392-NjOjmkcSTsis8sTdn49w",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/04_rinoceronte_fotograma_v1.png",
+ "ultimo": "docs/video/pruebas/04_rinoceronte_ultimo_v2.png",
+ "semilla": 14,
+ "prompt": "Natural-history documentary footage, real-time speed, camera locked on a tripod: no camera movement, no zoom, no cut. The clip goes smoothly from the first frame to the last frame; nothing else in the landscape changes. A Prosantorhinus, a small hornless Miocene rhinoceros with a barrel body and very short legs, stands belly-deep in a waterhole. 0-2 s: it stands still, ears flicking, water lapping at its flanks. 2-5 s: it slowly lowers its muzzle to the water and drinks, ripples spreading. It stays in the same place, in side view. Its shape never changes: no horn, short legs, heavy low head. Birds cross the sky, reeds sway. No new animals, no people. Audio: quiet natural ambience only - light wind, water, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796629392-NjOjmkcSTsis8sTdn49w",
+  "generation_id": "gen-vid-1796629392-NjOjmkcSTsis8sTdn49w",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629392-NjOjmkcSTsis8sTdn49w",
+  "status": "completed",
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  },
+  "expires_at": 1796715936
+ }
+}

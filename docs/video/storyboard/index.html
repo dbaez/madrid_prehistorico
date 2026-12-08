@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard vuelo sobre la charca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: mesa de montaje oscura, un solo tema. Tira de tiempo, vídeo del vuelo grabado en la escena 3D con su planta, y una ficha por tramo con tres fotogramas del vuelo y la foto que fija el aspecto. */
+:root{
+  --fondo:#16191c; --panel:#1f2428; --linea:#343b41; --texto:#e7e3da; --suave:#a2a79f;
+  --ocre:#e0a44a; --agua:#6fb3c4; --aviso:#e07a5f;
+  --titulo:"Barlow Condensed","Arial Narrow",sans-serif; --cuerpo:"IBM Plex Sans",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--fondo);color:var(--texto);font-family:var(--cuerpo);font-size:15px;line-height:1.5}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 56px;display:flex;flex-direction:column;gap:30px}
+h1,h2,h3{font-family:var(--titulo);font-weight:600;margin:0;text-wrap:balance;letter-spacing:.01em}
+p{margin:0}
+img,video{max-width:100%;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.cab{display:flex;flex-direction:column;gap:10px}
+.cab h1{font-size:40px;line-height:1.05}
+.cab .sub{color:var(--suave);max-width:74ch}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.dato{border:1px solid var(--linea);border-radius:4px;padding:5px 10px;font-size:13px;color:var(--suave)}
+.dato b{color:var(--texto);font-weight:600;font-variant-numeric:tabular-nums}
+.dato.estado{border-color:var(--aviso);color:var(--aviso)}
+</style>
+<header class="cab">
+  <h1>Vuelo sobre la charca</h1>
+  <p class="sub">Un solo plano. Empieza desde arriba: Madrid se disuelve y queda la sabana de hace 14 millones de años. El dron baja en un arco, pasa entre las patas del mastodonte que bebe, cruza la charca y llega a los caballos, que ya están inquietos. El perro-oso sale de un matorral y los persigue; el dron se eleva y se aleja. El fundido a negro va en el montaje.</p>
+  <div class="datos">
+    <span class="dato"><b>7</b> tramos</span>
+    <span class="dato"><b>50 s</b> sin cortes</span>
+    <span class="dato">Giros de cámara suavizados</span>
+    <span class="dato estado">Grabado en la escena 3D. Nada enviado a Seedance.</span>
+  </div>
+</header>
+
+<style>
+.tira{display:flex;gap:3px;height:44px}
+.tira div{background:var(--panel);border:1px solid var(--linea);border-radius:3px;display:flex;align-items:center;gap:8px;padding:0 9px;min-width:0;overflow:hidden;white-space:nowrap;font-size:12.5px;color:var(--suave)}
+.tira b{font-family:var(--titulo);font-size:20px;color:var(--ocre);font-weight:600}
+.tira .hecho{border-color:var(--agua)} .tira .hecho b{color:var(--agua)}
+@media (max-width:700px){.tira span{display:none}}
+</style>
+<section aria-label="Tira de tiempo">
+  <div class="tira">
+    <div class="hecho" style="flex:8"><b>A</b><span>Viaje atrás · 8 s</span></div>
+    <div style="flex:10"><b>B</b><span>Descenso · 10 s</span></div>
+    <div style="flex:6"><b>C</b><span>Mastodonte · 6 s</span></div>
+    <div style="flex:7"><b>D</b><span>Rinocerontes · 7 s</span></div>
+    <div style="flex:7"><b>E</b><span>Caballos · 7 s</span></div>
+    <div style="flex:7"><b>F</b><span>Persecución · 7 s</span></div>
+    <div style="flex:5"><b>G</b><span>Subida · 5 s</span></div>
+  </div>
+</section>
+
+<style>
+.vuelo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.vuelo video{width:100%;border-radius:6px;border:1px solid var(--linea);background:#000;aspect-ratio:854/480}
+.vuelo h2{font-size:26px;margin-bottom:8px}
+.vuelo p{color:var(--suave);max-width:60ch}
+.vuelo p+p{margin-top:8px}
+.vuelo svg{width:100%;height:auto;display:block;margin-top:14px;background:var(--panel);border:1px solid var(--linea);border-radius:6px}
+.vuelo .nota{font-size:13px}
+@media (max-width:820px){.vuelo{grid-template-columns:1fr}}
+</style>
+<section class="vuelo">
+  <div>
+    <video controls muted playsinline preload="metadata" src="vuelo_3d.mp4" aria-label="Vuelo completo grabado en la escena 3D"></video>
+  </div>
+  <div>
+    <h2>El vuelo, grabado en la escena 3D</h2>
+    <p>Los siete tramos seguidos, a 480p y 24 fps. Es la referencia de cámara, de posiciones y de acción para Seedance: el aspecto final no es este.</p>
+    <p>En la escena 3D los animales que corren usan el paso de andar acelerado y los pies patinan. Sirve para marcar por dónde van y a qué velocidad, no cómo se mueven.</p>
+    <svg viewBox="96 84 330 236" role="img" aria-label="Planta del vuelo: baja en arco hasta los mastodontes, cruza la charca, llega a los caballos y sigue la huida">
+      <defs>
+        <marker id="pc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0a44a"/></marker>
+        <marker id="pa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e07a5f"/></marker>
+        <marker id="ph" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e7e3da"/></marker>
+      </defs>
+      <circle cx="300" cy="200" r="46" fill="#24414a" stroke="#6fb3c4" stroke-width="1.5"/>
+      <text x="300" y="194" text-anchor="middle" fill="#6fb3c4" font-size="12" font-family="IBM Plex Sans,sans-serif">charca</text>
+      <path d="M 342 206 C 358 232, 346 270, 300 286 C 266 294, 236 284, 222 262" fill="none" stroke="#e7e3da" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#ph)"/>
+      <path d="M 352 166 L 344 196 C 352 224, 342 250, 324 266" fill="none" stroke="#e07a5f" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#pa)"/>
+      <path d="M 128 318 C 132 240, 168 168, 228 146 L 266 174 C 284 196, 292 222, 302 232 C 314 236, 326 226, 336 216 C 342 232, 336 250, 322 258" fill="none" stroke="#e0a44a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#pc)"/>
+      <g font-family="IBM Plex Sans,sans-serif" font-size="12" fill="#e7e3da">
+        <circle cx="256" cy="167" r="7" fill="#e7e3da"/><text x="244" y="186" text-anchor="end">mastodontes</text>
+        <circle cx="306" cy="243" r="5.5" fill="#e7e3da"/><text x="300" y="308" text-anchor="middle">rinocerontes (en el agua)</text>
+        <circle cx="342" cy="205" r="5.5" fill="#e7e3da"/><text x="354" y="209">caballos</text>
+        <circle cx="352" cy="164" r="6.5" fill="none" stroke="#8a9a58" stroke-width="3"/><text x="420" y="146" text-anchor="end" fill="#e07a5f">matorral y perro-oso</text>
+      </g>
+      <g font-family="Barlow Condensed,sans-serif" font-size="18" font-weight="600" fill="#e0a44a">
+        <text x="110" y="312">A</text><text x="150" y="204">B</text><text x="234" y="172">C</text><text x="270" y="214">D</text><text x="316" y="238">E</text><text x="352" y="244">F</text><text x="330" y="282">G</text>
+      </g>
+    </svg>
+    <p class="nota">Planta sin escala. Naranja: la cámara, que llega desde la vista aérea. Rojo: el perro-oso. Blanco: la huida de los caballos.</p>
+  </div>
+</section>
+
+<style>
+.tramos{display:flex;flex-direction:column;gap:18px}
+.tramo{background:var(--panel);border:1px solid var(--linea);border-radius:6px;overflow:hidden;min-width:0}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#000}
+.cuadro{position:relative;aspect-ratio:16/9;background:#000}
+.cuadro img{width:100%;height:100%;object-fit:cover}
+.cuadro .pie{position:absolute;left:8px;bottom:8px;background:rgba(22,25,28,.82);color:var(--texto);font-size:11.5px;padding:2px 7px;border-radius:3px;font-variant-numeric:tabular-nums}
+.ficha{padding:14px 16px 16px;display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:8px 22px;align-items:start}
+.cabeza{grid-column:1/-1;display:flex;align-items:baseline;gap:10px}
+.letra{font-family:var(--titulo);font-size:30px;color:var(--ocre);line-height:1;font-weight:600}
+.cabeza h3{font-size:23px;flex:1}
+.seg{font-size:13px;color:var(--suave);font-variant-numeric:tabular-nums;white-space:nowrap}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:5px 12px;max-width:74ch}
+dt{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--suave);padding-top:3px}
+dd{margin:0}
+.aspecto{margin:0;display:flex;flex-direction:column;gap:5px}
+.aspecto img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;border:1px solid var(--linea)}
+.aspecto figcaption{font-size:12px;color:var(--suave)}
+.hecha .letra{color:var(--agua)}
+@media (max-width:700px){.ficha{grid-template-columns:1fr}.aspecto{max-width:260px}}
+@media (max-width:520px){.tres{grid-template-columns:1fr}}
+</style>
+<section class="tramos">
+
+  <article class="tramo hecha">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_a1.jpg" alt="Vista aérea de Madrid hoy, con el lago de la Casa de Campo"><span class="pie">0 s · hoy</span></div>
+      <div class="cuadro"><img src="img/x_a2.jpg" alt="La ciudad a medio disolverse"><span class="pie">4 s</span></div>
+      <div class="cuadro"><img src="img/x_a3.jpg" alt="El mismo lugar hace 14 millones de años"><span class="pie">8 s · hace 14 Ma</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">A</span><h3>Viaje atrás</h3><span class="seg">0 a 8 s · ya generado en Seedance</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Aérea y fija. El cambio lo hace el paisaje.</dd>
+        <dt>Qué pasa</dt><dd>Madrid se disuelve y queda la sabana seca, con la charca donde hoy está el lago.</dd>
+        <dt>Unión</dt><dd>El dron empieza a moverse desde este mismo encuadre.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/a1_hoy.jpg" alt="Primer fotograma del clip ya generado en Seedance"><figcaption>Para la primera prueba vale el clip ya generado, con el lago redondo y el chorro</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_b1.jpg" alt="La sabana desde el aire, con la charca al fondo"><span class="pie">11 s</span></div>
+      <div class="cuadro"><img src="img/x_b2.jpg" alt="La charca más cerca, vista desde el aire"><span class="pie">14 s</span></div>
+      <div class="cuadro"><img src="img/x_b3.jpg" alt="El claro de los mastodontes, ya cerca del suelo"><span class="pie">17,4 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">B</span><h3>Descenso</h3><span class="seg">8 a 18 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Baja en un arco amplio, rodeando la charca por el oeste, hasta quedar alineada por detrás del mastodonte que bebe.</dd>
+        <dt>Qué pasa</dt><dd>La charca crece en cuadro y se ve a las manadas bebiendo en la orilla.</dd>
+        <dt>Unión</dt><dd>Termina a dos metros del suelo, con el mastodonte delante.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/b_charca.jpg" alt="Foto realista de la charca"><figcaption>Aspecto: plano 2</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_c1.jpg" alt="El mastodonte bebiendo, visto por detrás"><span class="pie">19,5 s</span></div>
+      <div class="cuadro"><img src="img/x_c2.jpg" alt="Entre las patas traseras del mastodonte"><span class="pie">21,1 s</span></div>
+      <div class="cuadro"><img src="img/x_c3.jpg" alt="Bajo el vientre, con las defensas y la trompa encima"><span class="pie">22,1 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">C</span><h3>Mastodonte</h3><span class="seg">18 a 24 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Remata la bajada entrando por detrás del animal: pasa entre sus patas, bajo el vientre, y sale junto a la cabeza.</dd>
+        <dt>Qué pasa</dt><dd>Las cuatro defensas y la trompa quedan encima de la cámara. Es el momento más cercano del vuelo.</dd>
+        <dt>Unión</dt><dd>Sale sobre el agua, con el segundo mastodonte a un lado.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/e_mastodontes.jpg" alt="Foto realista de los mastodontes"><figcaption>Aspecto: plano 3</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_d1.jpg" alt="La charca a ras de agua"><span class="pie">25 s</span></div>
+      <div class="cuadro"><img src="img/x_d2.jpg" alt="Los rinocerontes en el agua"><span class="pie">27,5 s</span></div>
+      <div class="cuadro"><img src="img/x_d3.jpg" alt="Un rinoceronte bebiendo, de cerca"><span class="pie">28,5 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">D</span><h3>Rinocerontes</h3><span class="seg">24 a 31 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Cruza la charca a ras de agua y pasa junto a los dos rinocerontes.</dd>
+        <dt>Qué pasa</dt><dd>Los <i>Prosantorhinus</i>, metidos hasta el vientre, ni se inmutan. Es la calma antes de la carrera.</dd>
+        <dt>Unión</dt><dd>La orilla de los caballos aparece delante.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/d_rinoceronte.jpg" alt="Foto realista del rinoceronte"><figcaption>Aspecto: plano 4</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_e1.jpg" alt="Los caballos, de espaldas, mirando hacia un matorral"><span class="pie">32,3 s</span></div>
+      <div class="cuadro"><img src="img/x_e2.jpg" alt="Los caballos inquietos; el perro-oso sale del matorral"><span class="pie">35,5 s</span></div>
+      <div class="cuadro"><img src="img/x_e3.jpg" alt="Los caballos echan a correr"><span class="pie">36,6 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">E</span><h3>Caballos</h3><span class="seg">31 a 38 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Sobre la orilla, baja, a pocos metros por detrás de los caballos. Mira por encima de ellos hacia el matorral.</dd>
+        <dt>Qué pasa</dt><dd>Los <i>Anchitherium</i> han dejado de beber, miran al matorral y dan pasos cortos. A los 35,5 s el perro-oso sale de entre las matas, a 35 m, y ellos echan a correr.</dd>
+        <dt>Unión</dt><dd>Los caballos salen de cuadro y el perro-oso viene de frente.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/c_caballos.jpg" alt="Foto realista de los caballos"><figcaption>Aspecto: plano 5</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_f1.jpg" alt="El perro-oso viene corriendo desde el matorral"><span class="pie">38,6 s</span></div>
+      <div class="cuadro"><img src="img/x_f2.jpg" alt="El perro-oso llega a la altura de la cámara"><span class="pie">39,6 s</span></div>
+      <div class="cuadro"><img src="img/x_f3.jpg" alt="El perro-oso adelanta a la cámara"><span class="pie">42,6 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">F</span><h3>Persecución</h3><span class="seg">38 a 45 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Arranca en la misma dirección que el perro-oso y él la adelanta: el giro es lento, sin latigazo.</dd>
+        <dt>Qué pasa</dt><dd>El <i>Amphicyon</i> pasa a unos cinco metros y sigue tras los caballos, que ya van lejos.</dd>
+        <dt>Unión</dt><dd>La cámara queda detrás del perro-oso, con los caballos delante.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/f_perro_oso.jpg" alt="Foto realista del perro-oso"><figcaption>Aspecto: plano 6</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="tramo">
+    <div class="tres">
+      <div class="cuadro"><img src="img/x_g1.jpg" alt="El perro-oso corre tras los caballos, vistos desde atrás y arriba"><span class="pie">45 s</span></div>
+      <div class="cuadro"><img src="img/x_g2.jpg" alt="La cámara sube; los animales se alejan"><span class="pie">47,5 s</span></div>
+      <div class="cuadro"><img src="img/x_g3.jpg" alt="Vista alta de la llanura con la charca a un lado"><span class="pie">50 s</span></div>
+    </div>
+    <div class="ficha">
+      <div class="cabeza"><span class="letra">G</span><h3>Subida</h3><span class="seg">45 a 50 s</span></div>
+      <dl>
+        <dt>Cámara</dt><dd>Afloja, se eleva y se queda atrás, mirando cómo se alejan.</dd>
+        <dt>Qué pasa</dt><dd>Los caballos escapan rodeando la charca. El perro-oso pierde terreno y se rinde. Fundido a negro, en el montaje.</dd>
+        <dt>Unión</dt><dd>Fin. En la escena 3D los caballos son puntos al final; en el vídeo habría que pedir polvo y más presencia.</dd>
+      </dl>
+      <figure class="aspecto"><img src="img/b_charca.jpg" alt="Foto realista de la charca"><figcaption>Aspecto: plano 2</figcaption></figure>
+    </div>
+  </article>
+
+</section>
+
+<style>
+.notas{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.notas h2{font-size:26px;margin-bottom:10px}
+.notas ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:66ch}
+.notas li::marker{color:var(--ocre);font-weight:600}
+.caja{background:var(--panel);border:1px solid var(--linea);border-radius:6px;padding:16px}
+.caja p{color:var(--suave)} .caja p+p{margin-top:8px} .caja b{color:var(--texto)}
+.aviso{color:var(--aviso)}
+code{font-size:13px;background:#12151780;padding:1px 5px;border-radius:3px}
+@media (max-width:760px){.notas{grid-template-columns:1fr}}
+</style>
+<section class="notas">
+  <div>
+    <h2>Cómo se rodaría</h2>
+    <ol>
+      <li>Seedance hace clips de 4 a 15 s, así que el plano va partido en los siete tramos. Cada uno tiene su clip en <code>docs/video/vuelo/</code>.</li>
+      <li>El clip de la escena 3D va como vídeo de referencia: fija el movimiento de cámara, dónde está cada animal y quién corre hacia dónde.</li>
+      <li>El aspecto lo ponen las fotos realistas ya validadas de cada manada, como imágenes de referencia.</li>
+      <li>Para que no se note el paso de un tramo a otro, el último fotograma de cada clip generado es el primero del siguiente. <span class="aviso">Por probar si se puede combinar con el vídeo de referencia.</span></li>
+      <li>Una sola luz. En la escena 3D ya es la misma en todo el vuelo; las fotos de aspecto actuales no la comparten y habría que igualarlas.</li>
+    </ol>
+  </div>
+  <div class="caja">
+    <p><b>Primera prueba: el tramo C.</b> Es el más exigente: la cámara pasa bajo el animal, con las cuatro defensas a medio metro. Si la anatomía aguanta ahí, aguanta en el resto.</p>
+    <p>Por comprobar en esa prueba: si Seedance arrastra el aspecto de la escena 3D, y cuánto cuesta con vídeo de entrada.</p>
+    <p>La emboscada, la carrera del perro-oso y la huida son licencia narrativa: no hay registro fósil de esa escena.</p>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

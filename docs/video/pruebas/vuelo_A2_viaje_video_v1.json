@@ -1,0 +1,25 @@
+{
+ "envio": {
+  "id": "gen-vid-1796647378-dCjbhpdTJD4ycLubVyb6",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647378-dCjbhpdTJD4ycLubVyb6",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 8,
+ "clip": "-",
+ "primer_fotograma": "docs/video/pruebas/vuelo_clave_K00_madrid_v1.png",
+ "ultimo_fotograma": "docs/video/pruebas/vuelo_clave_K08_mioceno_v1.png",
+ "imagenes": [],
+ "prompt": "Real aerial footage from a drone hovering high above the Casa de Campo park in Madrid, almost perfectly still. The shot is a journey 14 million years back in time, seen as one continuous time-lapse running backwards. The first frame is Madrid today; the last frame is exactly the same view 14 million years ago. The mountains, the horizon and the camera never move. The change is gradual and continuous over the whole clip - never a cut, a flash, a wipe or a sudden dissolve. In order: the traffic, the roads and the newest buildings fade and sink back into the ground from the outskirts inward, the skyscrapers go, then the old city thins to scattered villages and vanishes; the park's trees thin out one by one; the green dries to ochre and orange; the river dwindles to dry braided stream beds; the lake shrinks into one small muddy waterhole ringed by a few flat-topped trees. Meanwhile clouds race across the sky and shadows sweep over the land as days and seasons flicker past, then calm down at the end. Photorealistic throughout. No people, no text. Audio: a deep rushing wind, like time rewinding, that settles into the quiet of an empty savanna - light wind, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796647378-dCjbhpdTJD4ycLubVyb6",
+  "generation_id": "gen-vid-1796647378-dCjbhpdTJD4ycLubVyb6",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647378-dCjbhpdTJD4ycLubVyb6",
+  "status": "completed",
+  "usage": {
+   "cost": 0.56539,
+   "is_byok": false
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "envio": {
+  "id": "gen-vid-1796627116-saNIxDtL167BzLTSNgEp",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796627116-saNIxDtL167BzLTSNgEp",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/03_mastodontes_fotograma_v1.png",
+ "prompt": "Natural-history documentary footage, real-time speed, locked-off camera on a tripod. Two Gomphotherium, extinct four-tusked relatives of elephants, at a muddy waterhole in a dry Miocene savanna. The nearer animal slowly lowers its head and sweeps its short trunk over the cracked mud, then shifts its weight and takes one slow step. The farther animal dips its trunk into the water, drinks, and lifts its head slightly; water drips from the trunk. Ears flap slowly, tails swish, ripples spread across the water, a little dust drifts, reeds sway in a light breeze. Both animals keep their anatomy throughout: four tusks each (two upper, two shorter lower tusks on a long lower jaw) and a short trunk. Heavy, slow, elephant-like weight. No camera movement, no cuts, no new animals, no people, no morphing. Audio: quiet ambience only - wind, water, low rumbles, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796627116-saNIxDtL167BzLTSNgEp",
+  "generation_id": "gen-vid-1796627116-saNIxDtL167BzLTSNgEp",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796627116-saNIxDtL167BzLTSNgEp",
+  "status": "completed",
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  }
+ }
+}

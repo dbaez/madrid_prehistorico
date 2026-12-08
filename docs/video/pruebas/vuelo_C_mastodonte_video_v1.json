@@ -1,0 +1,26 @@
+{
+ "envio": {
+  "id": "gen-vid-1796639794-IBSjJijbef8Q5UzryP5m",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796639794-IBSjJijbef8Q5UzryP5m",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 6,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/a4e792d8198ad97e9a021545ff07952388e2ca1b/C_mastodonte_referencia.mp4",
+ "imagenes": [
+  "docs/video/pruebas/03_mastodontes_fotograma_v1.png",
+  "docs/referencias/paleoarte/gomphotherium.jpeg"
+ ],
+ "prompt": "Photorealistic natural-history documentary footage, filmed from a small drone flying very low. Follow the reference video exactly for the camera path, speed and framing and for the position of every animal: the camera approaches a large animal from behind while it drinks at the edge of a waterhole, passes between its hind legs, under its belly and out between its front legs beside its head, then continues low over the water. Ignore the low-poly look of the reference video: render everything as real-world footage with the appearance of the reference photo (the same skin, mud, water, light and dry savanna with flat-topped trees). The animal is a Gomphotherium, an extinct four-tusked relative of elephants, as in the reference drawing: two upper tusks pointing forward and down, and two shorter straight lower tusks side by side at the tip of a long lower jaw; a short, thick trunk; column-like legs; wrinkled grey-brown skin with dried mud. As the camera passes under it, the legs, the belly, the long lower jaw, the four tusks and the trunk are seen from below, very close. A second Gomphotherium stands at the shore a little further away. Central Spain, 14 million years ago, late dry season, warm low sun. One smooth continuous camera move, no cuts, no people, no text. Audio: quiet ambience only - light wind, water, a low rumble, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796639794-IBSjJijbef8Q5UzryP5m",
+  "generation_id": "gen-vid-1796639794-IBSjJijbef8Q5UzryP5m",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796639794-IBSjJijbef8Q5UzryP5m",
+  "status": "completed",
+  "usage": {
+   "cost": 0.5200678,
+   "is_byok": false
+  }
+ }
+}

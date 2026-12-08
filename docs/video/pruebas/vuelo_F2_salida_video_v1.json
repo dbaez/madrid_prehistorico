@@ -1,0 +1,29 @@
+{
+ "envio": {
+  "id": "gen-vid-1796647518-9H4R8GCX616IK3OiKnSm",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647518-9H4R8GCX616IK3OiKnSm",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/839105e68b5e66a8ae40436c60e9794b440a590e/ref_35_40.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_clave_K35_caballos_c_v2.png",
+ "ultimo_fotograma": "docs/video/pruebas/vuelo_clave_K40_perro_oso_suelo_v3.png",
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. Three small horses - Anchitherium, small primitive horses, slender and lightly built, with THREE toes on each foot (a central hoof flanked by two smaller side hooves), brown coat with faint darker vertical stripes on the flanks, pale belly, short upright mane and a tail ending in a dark tuft - stare at a dense thicket of thorny bushes, tense. Suddenly they wheel round and bolt out of frame at full gallop, raising dust, as a predator bursts out of the thicket and charges after them: an Amphicyon, a 'bear-dog': a massive animal with the heavy body, deep chest, humped shoulders and thick neck of a brown bear, thick short limbs with broad flat-footed bear paws, a long robust dog-like muzzle with a black nose and small rounded ears, and a long, thick, bushy tail like a wolf's; shaggy brown fur with paler throat and belly. It is NOT a cat or a lion: no feline face, no slender body, no thin tail. The drone swings round and drops to fly alongside the predator as it runs at a heavy, bounding gallop, close, side-on, dust and flakes of dried mud flying from its paws. Every animal's feet grip the ground: no sliding. The clip ends exactly on the last frame. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - a sudden burst of hooves on dry ground, heavy footfalls, panting, wind. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796647518-9H4R8GCX616IK3OiKnSm",
+  "generation_id": "gen-vid-1796647518-9H4R8GCX616IK3OiKnSm",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647518-9H4R8GCX616IK3OiKnSm",
+  "status": "completed",
+  "urls": [
+   "https://openrouter.ai/api/v1/videos/media/NeREA5r5yKVKKfJ5iQBxnoYGvkUHUkRlcWhHF7HTw9A"
+  ],
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  },
+  "expires_at": 1796734104
+ }
+}

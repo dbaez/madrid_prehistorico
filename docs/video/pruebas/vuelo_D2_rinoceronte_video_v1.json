@@ -1,0 +1,26 @@
+{
+ "envio": {
+  "id": "gen-vid-1796647477-qfYawjK9NIzE5mJWh1k5",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647477-qfYawjK9NIzE5mJWh1k5",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 4,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/839105e68b5e66a8ae40436c60e9794b440a590e/ref_24_28.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_clave_K24_mastodonte_v4.png",
+ "ultimo_fotograma": "docs/video/pruebas/vuelo_clave_K28_rinoceronte_c_v2.png",
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. The drone leaves the large four-tusked animal drinking at the right and flies low and steadily forward over the still water of the waterhole toward the far shore, where among reeds an animal wades in the shallows with its head low to the water: a Prosantorhinus, a small Miocene rhinoceros built like a small hippo: barrel-shaped body, very short stocky legs, large head held low, small ears, smooth grey skin with a few folds, and NO horn. A second one stands on the shore behind it. The drone arrives close to it at water level. The clip ends exactly on the last frame. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - water lapping, a snort, light wind, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796647477-qfYawjK9NIzE5mJWh1k5",
+  "generation_id": "gen-vid-1796647477-qfYawjK9NIzE5mJWh1k5",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796647477-qfYawjK9NIzE5mJWh1k5",
+  "status": "completed",
+  "usage": {
+   "cost": 0.284158,
+   "is_byok": false
+  },
+  "expires_at": 1796734011
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "envio": {
+  "id": "gen-vid-1796629447-FUTxVfHljYYr0xCaVrTx",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629447-FUTxVfHljYYr0xCaVrTx",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/06_perro_oso_fotograma_v2.png",
+ "ultimo": "docs/video/pruebas/06_perro_oso_ultimo_v2.png",
+ "semilla": 14,
+ "prompt": "Natural-history documentary footage, real-time speed, camera locked on a tripod: no camera movement, no zoom, no cut. The clip goes smoothly from the first frame to the last frame; nothing else in the landscape changes. An Amphicyon, a Miocene 'bear-dog' with a heavy bear-like body, a wolf-like head and a long thick tail, stands in dry grass watching something off-frame. 0-2 s: it stands still, nostrils and ears moving, tail swaying slowly. 2-5 s: it lowers its head slightly, opens its mouth to pant and lifts one front paw as if about to step. It stays in the same place, in side profile. Its shape never changes: bear-like body, long tail, long muzzle. Dry grass moves in the breeze, a little dust drifts. No new animals, no people. Audio: quiet natural ambience only - light wind, water, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796629447-FUTxVfHljYYr0xCaVrTx",
+  "generation_id": "gen-vid-1796629447-FUTxVfHljYYr0xCaVrTx",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629447-FUTxVfHljYYr0xCaVrTx",
+  "status": "completed",
+  "urls": [
+   "https://openrouter.ai/api/v1/videos/media/OHXHttqC7vWsEyMonNr_D0tg38XRtFoyPWN5Fp3wl4Q"
+  ],
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  },
+  "expires_at": 1796715983
+ }
+}

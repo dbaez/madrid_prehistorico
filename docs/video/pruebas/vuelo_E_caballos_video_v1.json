@@ -1,0 +1,15 @@
+{
+ "envio": {
+  "id": "gen-vid-1796645468-cbaCzaNhBPqy6v3wxlI7",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645468-cbaCzaNhBPqy6v3wxlI7",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 7,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/9fa644550a06503fbe7b3477fba425e56f53636e/tramo_E_caballos.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_D_ultimo_v1.png",
+ "ultimo_fotograma": null,
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. The drone leaves the water and flies low and slowly over the cracked mud toward three small horses standing near a dense green thicket of bushes; two are close, seen from behind, the third further off to the right. They are Anchitherium, small primitive horses, slender and lightly built, with THREE toes on each foot (a central hoof flanked by two smaller side hooves), brown coat with faint darker vertical stripes on the flanks, pale belly, short upright mane and a tail ending in a dark tuft. The horses have stopped drinking and are uneasy: heads high, ears pricked, staring at the thicket, shifting their weight, stamping, sidestepping, tails flicking. The camera drifts past them toward the thicket. In the last second they wheel round and bolt out of frame at full gallop, raising dust, as a large dark animal breaks out of the bushes. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - tense quiet, nervous snorts, hooves stamping, then sudden galloping hoofbeats. No music, no voice."
+}

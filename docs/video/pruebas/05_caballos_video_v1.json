@@ -1,0 +1,25 @@
+{
+ "envio": {
+  "id": "gen-vid-1796629419-U1wKUpIjpb0X6MhFvzbe",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629419-U1wKUpIjpb0X6MhFvzbe",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 5,
+ "fotograma": "docs/video/pruebas/05_caballos_fotograma_v1.png",
+ "ultimo": "docs/video/pruebas/05_caballos_ultimo_v1.png",
+ "semilla": 14,
+ "prompt": "Natural-history documentary footage, real-time speed, camera locked on a tripod: no camera movement, no zoom, no cut. The clip goes smoothly from the first frame to the last frame; nothing else in the landscape changes. Two Anchitherium, small three-toed Miocene horses with faintly striped brown coats, stand at the shore of a waterhole. 0-2 s: both stand alert, ears turning, tails swishing. 2-5 s: the nearer one slowly lowers its head toward the ground; the other turns its head to look toward the camera, ears pricked. They stay in their places and do not walk away. Their shape never changes: small, slender, three toes on each foot, short upright mane, tufted tail. Reeds sway, light ripples on the water. No new animals, no people. Audio: quiet natural ambience only - light wind, water, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796629419-U1wKUpIjpb0X6MhFvzbe",
+  "generation_id": "gen-vid-1796629419-U1wKUpIjpb0X6MhFvzbe",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629419-U1wKUpIjpb0X6MhFvzbe",
+  "status": "completed",
+  "usage": {
+   "cost": 0.354466,
+   "is_byok": false
+  },
+  "expires_at": 1796715963
+ }
+}

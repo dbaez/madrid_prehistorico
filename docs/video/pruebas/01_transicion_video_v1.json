@@ -1,0 +1,24 @@
+{
+ "envio": {
+  "id": "gen-vid-1796629345-QjQhfI0P4hztPeemJwjt",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629345-QjQhfI0P4hztPeemJwjt",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 8,
+ "fotograma": "docs/video/pruebas/01_transicion_fotograma_v1.png",
+ "ultimo": "docs/video/pruebas/01_transicion_ultimo_v1.png",
+ "semilla": 14,
+ "prompt": "Locked aerial camera: no camera movement, no zoom, no cut. A continuous time-lapse through deep time from the first frame to the last frame: the city fades and dissolves into bare ground, the green park dries and thins out, the river dries up, the lake shrinks into a small waterhole, and the land turns into an orange dry savanna. The horizon and the mountain range stay fixed throughout. Smooth, gradual transformation with no flashes. No people, no text. Audio: soft wind and a low sustained tone that fades; no music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796629345-QjQhfI0P4hztPeemJwjt",
+  "generation_id": "gen-vid-1796629345-QjQhfI0P4hztPeemJwjt",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796629345-QjQhfI0P4hztPeemJwjt",
+  "status": "completed",
+  "usage": {
+   "cost": 0.56539,
+   "is_byok": false
+  }
+ }
+}

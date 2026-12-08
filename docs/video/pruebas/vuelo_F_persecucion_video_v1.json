@@ -1,0 +1,29 @@
+{
+ "envio": {
+  "id": "gen-vid-1796645787-PhTz23txbjjKjR1YoaNa",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645787-PhTz23txbjjKjR1YoaNa",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 7,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/9fa644550a06503fbe7b3477fba425e56f53636e/tramo_F_persecucion.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_E_ultimo_v2.png",
+ "ultimo_fotograma": null,
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone. The first frame is the start of the shot: keep its photorealistic look - real skin and fur, real mud, water, vegetation and light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal is and how it moves. Never show the low-poly, computer-graphics look of the reference video: no polygon trees, no tiled ground, no flat colours. Central Spain 14 million years ago, dry savanna with scattered flat-topped trees, late dry season, warm low sun. A predator bursts out of the thicket and charges across the cracked mud: an Amphicyon, a 'bear-dog': a massive animal with the heavy body, deep chest, humped shoulders and thick neck of a brown bear, thick short limbs with broad flat-footed bear paws, a long robust dog-like muzzle with a black nose and small rounded ears, and a long, thick, bushy tail like a wolf's; shaggy brown fur with paler throat and belly. It is NOT a cat or a lion: no feline face, no slender body, no thin tail. It runs at a heavy, bounding gallop, chasing the small horses that flee far ahead in a cloud of dust. The drone swings round and flies alongside it at shoulder height, close: muscles and fur moving, dust and dried mud flying from its paws. Then the drone lifts a little and falls behind, watching it run away across the open plain after the horses, small in the distance under their dust. Every animal's feet grip the ground: no sliding. One smooth continuous camera move, no cuts, no people, no text. Audio: natural ambience only - heavy footfalls, panting, distant galloping hoofbeats, wind. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796645787-PhTz23txbjjKjR1YoaNa",
+  "generation_id": "gen-vid-1796645787-PhTz23txbjjKjR1YoaNa",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796645787-PhTz23txbjjKjR1YoaNa",
+  "status": "completed",
+  "urls": [
+   "https://openrouter.ai/api/v1/videos/media/BqpDRc7w8VDTjDJK8V7do8t08EdHS4edCpzjlepI98k"
+  ],
+  "usage": {
+   "cost": 0.495082,
+   "is_byok": false
+  },
+  "expires_at": 1796732412
+ }
+}

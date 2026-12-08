@@ -1,0 +1,24 @@
+{
+ "envio": {
+  "id": "gen-vid-1796640948-UC5Qv5LyddooIvkRBaKL",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796640948-UC5Qv5LyddooIvkRBaKL",
+  "status": "pending"
+ },
+ "modelo": "bytedance/seedance-2.0",
+ "size": "854x480",
+ "duration": 6,
+ "clip": "https://raw.githubusercontent.com/dbaez/madrid_prehistorico/a4e792d8198ad97e9a021545ff07952388e2ca1b/C_mastodonte_referencia.mp4",
+ "primer_fotograma": "docs/video/pruebas/vuelo_C_mastodonte_primero_v2b.png",
+ "imagenes": [],
+ "prompt": "Real-world natural-history documentary footage filmed from a small drone flying very low. The first frame is the start of the shot: keep its photorealistic look - real skin, mud, water, light - in every frame until the end. Take ONLY the camera movement from the reference video: its path, speed and framing, and where each animal stands. Never show the low-poly, computer-graphics look of the reference video. The camera flies forward toward the animal that is drinking at the edge of the waterhole, seen from behind; it passes between its hind legs, under its belly and out between its front legs beside its lowered head, then continues low over the water. The animal is a Gomphotherium, an extinct four-tusked relative of elephants: two upper tusks pointing forward and down, and two shorter straight lower tusks side by side at the tip of a long lower jaw; a short, thick trunk; column-like legs; wrinkled grey-brown skin with dried mud. As the camera passes under it, the legs, the belly, the long lower jaw, the four tusks and the trunk are seen from below, very close. A second Gomphotherium stands at the shore a little further away. One smooth continuous camera move, no cuts, no people, no text. Audio: quiet ambience only - light wind, water, a low rumble, distant birds. No music, no voice.",
+ "resultado": {
+  "id": "gen-vid-1796640948-UC5Qv5LyddooIvkRBaKL",
+  "generation_id": "gen-vid-1796640948-UC5Qv5LyddooIvkRBaKL",
+  "polling_url": "https://openrouter.ai/api/v1/videos/gen-vid-1796640948-UC5Qv5LyddooIvkRBaKL",
+  "status": "completed",
+  "usage": {
+   "cost": 0.424774,
+   "is_byok": false
+  }
+ }
+}

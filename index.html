@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Casa de Campo, hace 14 millones de años</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #222; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; -webkit-user-select: none; user-select: none; }
+  [hidden] { display: none !important; }
+  /* ?clean=1: sin interfaz, para sacar fotogramas y vídeo */
+  .clean #era, .clean #bar, .clean #note, .clean #overlay, .clean #ficha, .clean #vignette { display: none !important; }
+  #scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #era { position: fixed; top: 18px; left: 20px; margin: 0; padding: 10px 16px; font-size: 22px; font-weight: 700; color: #fff; background: rgba(20, 20, 20, .82); border-radius: 10px; }
+  #note { position: fixed; bottom: 6px; left: 10px; font-size: 11px; color: rgba(255, 255, 255, .75); text-shadow: 0 1px 2px #000; }
+  #bar { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); width: min(720px, calc(100% - 40px)); box-sizing: border-box; display: flex; align-items: center; gap: 14px; padding: 14px 18px; color: #fff; font-size: 17px; font-weight: 600; background: rgba(20, 20, 20, .82); border-radius: 14px; }
+  #bar span { white-space: nowrap; }
+  #replay, #tour, #sound { font: inherit; font-size: 15px; font-weight: 700; padding: 8px 12px; color: #1c1c1c; background: #f0b84a; border: 0; border-radius: 9px; cursor: pointer; white-space: nowrap; }
+  #time { flex: 1; height: 36px; accent-color: #f0b84a; }
+
+  .place { padding: 2px 8px; font-size: 13.5px; font-weight: 600; color: #fff; background: rgba(20, 20, 20, .55); border-radius: 6px; }
+  .place::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1.5px; height: 14px; background: rgba(255,255,255,.8); }
+  #overlay { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+  .tag { position: absolute; left: 0; top: 0; white-space: nowrap; font: inherit; }
+  .marker { pointer-events: auto; cursor: pointer; padding: 8px 13px; font-size: 15px; font-weight: 700; color: #1c1c1c; background: #f0b84a; border: 3px solid #fff; border-radius: 999px; box-shadow: 0 3px 10px rgba(0, 0, 0, .45); }
+  .marker::after { content: ""; position: absolute; left: 50%; top: 100%; width: 3px; height: 16px; margin-left: -1.5px; background: #fff; }
+  .scale { padding: 3px 8px; font-size: 14px; font-weight: 700; color: #1c1c1c; background: #fff; border-radius: 6px; }
+
+  #ficha { position: fixed; top: 16px; right: 16px; bottom: 16px; width: min(380px, calc(100% - 32px)); box-sizing: border-box; overflow-y: auto; padding: 18px 20px; color: #fff; background: rgba(20, 20, 20, .88); border-radius: 16px; -webkit-user-select: text; user-select: text; }
+  #ficha h2 { margin: 14px 0 2px; font-size: 24px; line-height: 1.15; }
+  #f-cient { margin: 0 0 10px; font-style: italic; font-size: 16px; color: #f0b84a; }
+  #f-resumen { margin: 0 0 6px; font-size: 18px; line-height: 1.35; }
+  #ficha h3 { margin: 16px 0 4px; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: #f0b84a; }
+  #ficha section p { margin: 0; font-size: 16px; line-height: 1.45; }
+  #ficha ul { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  #ficha li { padding: 4px 10px; font-size: 13.5px; border-radius: 999px; }
+  #ficha li.ev { background: #2f6b4a; }
+  #ficha li.li { background: #6b4a2f; }
+  #ficha button { font: inherit; font-size: 16px; font-weight: 700; padding: 10px 14px; color: #1c1c1c; background: #fff; border: 0; border-radius: 10px; cursor: pointer; }
+  #ficha button:disabled { opacity: .35; }
+  #ficha #next, #ficha #season { background: #f0b84a; }
+  #season { display: block; width: 100%; margin-top: 16px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .nav.end { margin-top: 20px; }
+  #f-num { font-size: 14px; color: #cfcfcf; }
+  .chk { display: flex; align-items: center; gap: 10px; margin-top: 18px; font-size: 16px; }
+  .chk input { width: 22px; height: 22px; accent-color: #f0b84a; }
+  body.limpio #era, body.limpio #note, body.limpio #bar, body.limpio #ficha, body.limpio #overlay { display: none !important; }
+  @media (max-width: 720px), (orientation: portrait) {
+    #ficha { top: auto; left: 12px; right: 12px; bottom: 12px; width: auto; max-height: 46%; }
+  }
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<h1 id="era"></h1>
+<div id="overlay"></div>
+<div id="note">Prototipo · relieve y edificios aproximados · doble toque para acercarse</div>
+<div id="bar"><button id="replay" aria-label="Repetir el viaje">↻ Repetir</button><span>Hoy</span><input id="time" type="range" min="0" max="1000" value="0" aria-label="Viaje en el tiempo"><span>Hace 14 Ma</span><button id="tour" hidden>Recorrido ▶</button><button id="sound" aria-label="Sonido">🔊</button></div>
+<aside id="ficha" hidden>
+  <div class="nav"><button id="volver">Toda la escena</button><span id="f-num"></span></div>
+  <h2 id="f-nombre"></h2>
+  <p id="f-cient"></p>
+  <p id="f-resumen"></p>
+  <div id="f-bloques"></div>
+  <h3>Evidencia</h3><ul id="f-evid"></ul>
+  <h3>Licencia artística</h3><ul id="f-lic"></ul>
+  <button id="season"></button>
+  <label class="chk" id="narr-row"><input type="checkbox" id="narr"> Narración en voz alta</label>
+  <label class="chk" id="escala-row"><input type="checkbox" id="escala" checked> Silueta humana de referencia</label>
+  <div class="nav end"><button id="prev">← Anterior</button><button id="next">Siguiente →</button></div>
+</aside>
+<script src="dist/app.js"></script>
+</body>
+</html>
